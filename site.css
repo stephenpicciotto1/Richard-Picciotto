@@ -1,0 +1,151 @@
+/* VOICE occasion, solemn and steady: the official site of a 9/11 survivor and speaker
+   IDEA the firehouse: FDNY red, smoke-dark steel, white apparatus lettering
+   PICTURE the Last Man Down cover beside the introduction; full keynotes on video
+   COLOUR smoke #17181a bands, FDNY red #c8102e accent, white ground (near-black at night)
+   TYPE Barlow Condensed 700 display + Barlow text
+   LAYOUT laptop: two-column bands up to 1240px; phone: stacked, title then picture then actions */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141516,#ecebe8);--soft:light-dark(#55585c,#a9abad);--line:light-dark(#dcdcdc,#2c2e31);--panel:light-dark(#f4f3f1,#1b1c1e);--red:#c8102e;--redink:light-dark(#a50d26,#ff6b7d);--smoke:#17181a}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(34px,4.6vw,50px)}
+h3{font-size:26px}
+p{margin:0 0 1em}
+a{color:inherit}
+.nw{white-space:nowrap}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:16px;top:8px;z-index:9;background:#fff;color:#000;padding:8px 12px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.panel{background:var(--panel)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);align-items:start}
+.lede{font-size:clamp(19px,2vw,22px);line-height:1.5}
+.more{font-weight:600;color:var(--redink)}
+.more.light{color:#ff9aa7}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;background:var(--red);color:#fff;border:2px solid var(--red);border-radius:3px;font:600 17px/1 Barlow,sans-serif;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:#a50d26;border-color:#a50d26}
+.btn.sm{min-height:40px;padding:0 16px;font-size:15px}
+.btn.ghost{background:transparent;border-color:#ffffff88;color:#fff}
+.btn.ghost:hover{background:#ffffff14}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
+.btn.alt:hover{border-color:var(--ink)}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid #ff9aa7;outline-offset:2px}
+.ctas,.buy{display:flex;flex-wrap:wrap;gap:12px}
+.buy{margin-top:24px}
+.note{color:var(--soft);font-size:15px;margin-top:16px}
+/* header */
+.top{position:sticky;top:0;z-index:5;background:var(--smoke);color:#fff;border-bottom:3px solid var(--red)}
+.bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px) 4px}
+.mark{font:700 24px/1 "Barlow Condensed",sans-serif;text-decoration:none;margin-right:auto;white-space:nowrap}
+.bar .btn{white-space:nowrap}
+.links{display:flex;gap:4px 22px;padding:0 max(5vw,16px) 6px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;color:#cfcfcf;font-weight:500;padding:8px 0;border-bottom:2px solid transparent}
+.links a:hover{color:#fff}
+.links a[aria-current]{color:#fff;border-bottom-color:var(--red)}
+/* home hero */
+.hero{background:var(--smoke);color:#fff}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,290px);align-items:center;gap:clamp(28px,6vw,88px);min-height:min(68svh,620px)}
+.hero h1{font-size:clamp(54px,8.6vw,108px);line-height:.95}
+.role{font-size:clamp(19px,2vw,22px);color:#e4e4e4;max-width:36em;margin:22px 0 30px}
+.role b{color:#fff;font-weight:600}
+.bk{display:block;text-decoration:none;color:#cfcfcf;font-size:15px;text-align:center}
+.bk img{display:block;width:100%;height:auto;border-radius:2px;box-shadow:14px 14px 0 var(--red),0 18px 40px #0008;margin-bottom:22px;transition:transform .25s}
+.bk:hover img{transform:translateY(-4px)}
+/* inner page header */
+.phead{background:var(--smoke);color:#fff;padding-block:clamp(32px,5vw,64px)}
+.phead h1{font-size:clamp(44px,6.4vw,76px)}
+.phead .role{margin-bottom:0}
+.crumbs{font-size:15px;color:#bdbdbd;margin-bottom:14px}
+.crumbs a{color:#fff}
+/* facts */
+.facts{background:var(--red);color:#fff;padding-block:clamp(28px,3.5vw,44px)}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:20px 40px}
+.facts .n{font:700 clamp(38px,4.4vw,54px)/1 "Barlow Condensed",sans-serif}
+.facts .t{font-size:16px;margin-top:6px;color:#fde7ea}
+/* talks */
+.talks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:36px;border-top:2px solid var(--ink)}
+.talk{padding:26px 0;border-bottom:1px solid var(--line)}
+.talk h3{margin-bottom:8px}
+.talk .for{color:var(--redink);font-weight:600;font-size:15px;margin-bottom:8px}
+.talk p{margin:0;color:var(--soft)}
+.lessons{background:var(--panel)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;margin-top:32px}
+.three h3{font-size:32px;color:var(--redink);margin-bottom:8px}
+.three p{color:var(--soft);margin:0}
+.aud{padding-left:20px;margin:0 0 18px}
+.aud li{margin-bottom:8px}
+/* book */
+.book{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.cover{display:block;width:100%;height:auto;border-radius:2px;box-shadow:12px 12px 0 var(--red)}
+blockquote{margin:0 0 18px;padding-left:18px;border-left:3px solid var(--red);font-size:19px}
+blockquote cite{display:block;font-style:normal;font-size:15px;color:var(--soft);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--soft);font-size:15px}
+.scroll{overflow-x:auto}
+/* praise */
+.praise{background:var(--red);color:#fff}
+.praise .big{border:0;padding:0;margin:0 auto;max-width:900px;font:700 clamp(30px,4.2vw,48px)/1.1 "Barlow Condensed",sans-serif;text-align:center;text-wrap:balance}
+.praise .big cite{color:#fde7ea;font:500 18px/1.4 Barlow,sans-serif;margin-top:16px}
+/* videos */
+.videos{background:var(--smoke);color:#fff}
+.vgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.vfeat{align-items:center}
+.vid{display:flex;flex-direction:column;text-decoration:none;color:#fff}
+.thumb{position:relative;display:block;aspect-ratio:16/9;background:linear-gradient(135deg,#2b2d31,#111214);border-radius:3px;overflow:hidden;margin-bottom:12px}
+.thumb img,.thumb iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.play{position:absolute;left:50%;top:50%;width:72px;height:72px;margin:-36px 0 0 -36px;border-radius:50%;background:var(--red);box-shadow:0 6px 24px #0007;transition:transform .2s}
+.play::after{content:"";position:absolute;left:29px;top:22px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+.vid:hover .play{transform:scale(1.08)}
+.vt{font:700 24px/1.15 "Barlow Condensed",sans-serif}
+.vs{color:#bdbdbd;font-size:15px;margin-top:4px}
+/* about prose */
+.prose{max-width:760px}
+.prose h2{font-size:clamp(30px,3.6vw,40px);margin:40px 0 12px}
+.src{padding-left:20px;color:var(--soft);font-size:16px}
+.src li{margin-bottom:6px}
+.src a{color:var(--ink)}
+/* media */
+@media(min-width:861px){.two>h2{position:sticky;top:130px}}
+.mlist{list-style:none;padding:0;margin:0;border-top:2px solid var(--ink)}
+.mlist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mlist b{font-weight:600;font-size:18px}
+.mlist span{grid-column:1;color:var(--soft)}
+.mlist small{grid-column:2;grid-row:1/span 2;align-self:center;font-size:15px;text-align:right}
+.mlist small a{color:var(--redink);font-weight:600}
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:6px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:19px;padding:12px 0;min-height:44px}
+.faq details p{color:var(--soft);margin:0 0 14px}
+/* booking */
+.booking{background:var(--smoke);color:#fff}
+.booking .lede{color:#d6d6d6;margin-top:16px}
+.booking .ctas{margin-top:24px}
+.ready{background:#222326;padding:clamp(20px,3vw,32px);border-radius:4px}
+.ready h3{margin-bottom:12px}
+.ready ul{padding-left:20px;color:#d6d6d6;margin:0 0 18px}
+.ready li{margin-bottom:8px}
+.ready .other{color:#bdbdbd;font-size:15px;margin:0}
+.booking a:not(.btn){color:#fff}
+.big-mail{font:700 clamp(22px,2.4vw,28px)/1.2 "Barlow Condensed",sans-serif;overflow-wrap:anywhere;white-space:normal}
+/* contact */
+.routes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.route{border-top:4px solid var(--red);padding-top:20px}
+.route h2{font-size:32px;margin-bottom:10px}
+.route p{color:var(--soft)}
+.route .big-mail{color:var(--ink)}
+/* footer */
+footer{background:#0e0f10;color:#bdbdbd;font-size:15px}
+footer a{color:#fff}
+.foot{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1.2fr);gap:28px}
+.foot nav{display:flex;flex-direction:column;gap:6px}
+.foot nav a{text-decoration:none}
+.fname{font:700 24px/1 "Barlow Condensed",sans-serif;color:#fff;margin-bottom:10px}
+.small{margin-top:28px;padding-top:18px;border-top:1px solid #2a2b2e;color:#8d8f92}
+@media(max-width:860px){.hgrid{grid-template-columns:minmax(0,1fr);min-height:0}.bk{width:min(220px,60vw);margin:8px auto 0}.two,.book,.foot{grid-template-columns:minmax(0,1fr)}.cover{max-width:240px}.routes{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.talks,.three,.vgrid{grid-template-columns:minmax(0,1fr)}.mark{font-size:20px}.bar .btn{font-size:14px;padding:0 12px;min-height:38px}.mlist li{grid-template-columns:minmax(0,1fr)}.mlist small{grid-column:1;grid-row:auto;text-align:left}table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--soft)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bk img,.play{transition:none}}
